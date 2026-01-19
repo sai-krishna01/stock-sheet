@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Admin Dashboard</h2>
+<button id="logoutBtn">Logout</button>
+
+<a href="daily-sheet.html">
+  <button>View Daily Sheet</button>
+</a>
+
+<a href="stock-transfer.html">
+  <button>Stock Transfer</button>
+</a>
+
+
+<hr>
+
+<a href="opening-stock.html"><button>Opening Stock Setup</button></a>
+<a href="brand-master.html"><button>Brand & Size Master</button></a>
+
+<hr>
+
+<h3>Create Staff User</h3>
+<input type="email" id="userEmail" placeholder="Staff Email">
+<input type="password" id="userPassword" placeholder="Password">
+
+<select id="outletSelect">
+  <option value="">Select Outlet</option>
+</select>
+
+<button id="createUserBtn">Create User</button>
+
+<hr>
+
+<h3>Upload Bill (PDF / Excel)</h3>
+
+<select id="billOutletSelect">
+  <option value="">Select Outlet</option>
+</select>
+
+<input type="file" id="billFile" accept=".pdf,.xls,.xlsx">
+<button id="uploadBillBtn">Upload Bill</button>
+
+<p id="msg" style="color:green;"></p>
+<p id="error" style="color:red;"></p>
+
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+<script type="module" src="js/admin.js"></script>
+
+</body>
+</html>

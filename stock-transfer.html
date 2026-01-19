@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Stock Transfer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Stock Transfer (Admin)</h2>
+
+<a href="admin.html"><button>Back</button></a>
+<button id="logoutBtn">Logout</button>
+
+<hr>
+
+<label>Transfer Date</label>
+<input type="date" id="transferDate">
+
+<label>From Outlet</label>
+<select id="fromOutlet"></select>
+
+<label>To Outlet</label>
+<select id="toOutlet"></select>
+
+<label>Brand & Size</label>
+<select id="brandSize"></select>
+
+<label>Quantity (Bottles)</label>
+<input type="number" id="qty">
+
+<button id="transferBtn">Transfer Stock</button>
+
+<p id="msg" style="color:green"></p>
+<p id="error" style="color:red"></p>
+
+<script type="module" src="js/stock-transfer.js"></script>
+</body>
+</html>

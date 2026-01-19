@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Brand Master</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Brand Master (Admin Only)</h2>
+
+<button id="logoutBtn">Logout</button>
+<a href="admin.html"><button>Back to Admin</button></a>
+
+<hr>
+
+<h3>Add Brand & Size</h3>
+
+<input type="text" id="brandName" placeholder="Brand Name (e.g. KINGFISHER)">
+<input type="number" id="sizeML" placeholder="Size in ML (e.g. 750)">
+<input type="number" id="bpc" placeholder="Bottles Per Case (e.g. 12)">
+<input type="number" id="mrp" placeholder="MRP (e.g. 1800)">
+<input type="number" id="discount" placeholder="Discount (optional)">
+<button id="addBrandBtn">Add Brand</button>
+
+<p id="msg" style="color:green;"></p>
+<p id="error" style="color:red;"></p>
+
+<hr>
+
+<h3>Existing Brand Sizes</h3>
+
+<table border="1" width="100%">
+  <thead>
+    <tr>
+      <th>Brand</th>
+      <th>Size (ml)</th>
+      <th>PT</th>
+      <th>BPC</th>
+      <th>MRP</th>
+      <th>Discount</th>
+    </tr>
+  </thead>
+  <tbody id="brandTable"></tbody>
+</table>
+
+<script type="module" src="js/brand-master.js"></script>
+</body>
+</html>

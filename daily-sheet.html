@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Daily Stock Sheet</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Daily Stock Sheet</h2>
+
+<a href="admin.html"><button>Back</button></a>
+<button id="logoutBtn">Logout</button>
+
+<hr>
+
+<label>Date</label>
+<input type="date" id="sheetDate">
+
+<label>Outlet</label>
+<select id="outletSelect"></select>
+
+<button id="loadSheetBtn">Load Sheet</button>
+<button id="downloadCSV">Download CSV</button>
+<button id="downloadExcel">Download Excel</button>
+<button id="downloadPDF">Download PDF</button>
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.29/jspdf.plugin.autotable.min.js"></script>
+
+
+<hr>
+
+<table border="1" width="100%">
+  <thead>
+    <tr>
+      <th>SNO</th>
+      <th>CASES</th>
+      <th>NAME</th>
+      <th>PT</th>
+      <th>RACK</th>
+      <th>OB</th>
+      <th>REC</th>
+      <th>TTL</th>
+      <th>CB</th>
+      <th>SALE</th>
+      <th>MRP</th>
+      <th>DISCOUNT</th>
+      <th>TOTAL</th>
+    </tr>
+  </thead>
+  <tbody id="sheetBody"></tbody>
+</table>
+
+<p id="error" style="color:red"></p>
+
+<script type="module" src="js/daily-sheet.js"></script>
+</body>
+</html>

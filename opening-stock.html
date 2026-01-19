@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Opening Stock Setup</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Opening Stock Setup (One Time)</h2>
+
+<select id="outletSelect">
+  <option value="">Select Outlet</option>
+</select>
+
+<table border="1" width="100%">
+  <thead>
+    <tr>
+      <th>Brand</th>
+      <th>PT</th>
+      <th>Size (ml)</th>
+      <th>Bottles / Case</th>
+      <th>Cases</th>
+      <th>Loose Bottles</th>
+    </tr>
+  </thead>
+  <tbody id="brandRows"></tbody>
+</table>
+
+<button id="saveOpeningStock">Save Opening Stock</button>
+
+<p id="msg"></p>
+<p id="error" style="color:red;"></p>
+
+<script type="module" src="js/opening-stock.js"></script>
+</body>
+</html>

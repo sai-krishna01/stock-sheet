@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <h2>User Dashboard – Daily Stock Entry</h2>
+  <button id="logoutBtn">Logout</button>
+  <p id="outletInfo"></p>
+
+  <hr>
+<label><b>Select Date:</b></label>
+<input type="date" id="stockDate">
+
+  <table border="1" width="100%">
+    <thead>
+      <tr>
+        <th>SNO</th>
+        <th>CASES</th>
+        <th>NAME</th>
+        <th>PT</th>
+        <th>RACK</th>
+        <th>OB</th>
+        <th>REC</th>
+        <th>TTL</th>
+        <th>CB</th>
+        <th>SALE</th>
+        <th>MRP</th>
+        <th>DISCOUNT</th>
+        <th>TOTAL</th>
+      </tr>
+    </thead>
+    <tbody id="stockBody">
+      <!-- rows added by JS -->
+    </tbody>
+  </table>
+
+  <button id="saveStockBtn">Save Daily Stock</button>
+
+  <p id="msg" style="color:green;"></p>
+  <p id="error" style="color:red;"></p>
+
+  <script type="module" src="js/user.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Owner Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Owner Dashboard (Read Only)</h2>
+
+<button id="logoutBtn">Logout</button>
+
+<hr>
+
+<h3>System Overview</h3>
+<ul>
+  <li>Total Outlets: <b id="outletCount">0</b></li>
+  <li>Total Admins: <b id="adminCount">0</b></li>
+  <li>Total Staff: <b id="staffCount">0</b></li>
+  <li>Total Brand Sizes: <b id="brandCount">0</b></li>
+</ul>
+
+<hr>
+
+<h3>Outlet Summary (Today)</h3>
+
+<table border="1" width="100%">
+  <thead>
+    <tr>
+      <th>Outlet</th>
+      <th>Location</th>
+      <th>Total Sale</th>
+      <th>Total Closing</th>
+      <th>Last Entry Date</th>
+      <th>View Sheet</th>
+    </tr>
+  </thead>
+  <tbody id="outletTable"></tbody>
+</table>
+
+<script type="module" src="js/owner-dashboard.js"></script>
+</body>
+</html>

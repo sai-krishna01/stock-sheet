@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Brand Size Master</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Brand Size Master</h2>
+
+<select id="brandSelect"></select>
+
+<input type="number" id="sizeML" placeholder="Size (ml)">
+<input type="number" id="bpc" placeholder="Bottles Per Case">
+<input type="number" id="mrp" placeholder="MRP">
+<input type="number" id="discount" placeholder="Discount">
+
+<button id="addSizeBtn">Add Size</button>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>Brand</th>
+      <th>Size</th>
+      <th>BPC</th>
+      <th>MRP</th>
+    </tr>
+  </thead>
+  <tbody id="sizeTable"></tbody>
+</table>
+
+<script type="module" src="js/brand-size.js"></script>
+</body>
+</html>
