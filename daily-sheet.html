@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <title>Daily Stock Sheet</title>
@@ -8,53 +8,112 @@
 </head>
 <body>
 
-<h2>Daily Stock Sheet</h2>
+<div class="container">
 
-<a href="admin.html"><button>Back</button></a>
-<button id="logoutBtn">Logout</button>
+  <!-- ================= HEADER ================= -->
+  <div class="header">
+    <h2>Daily Stock Sheet</h2>
+    <div class="flex">
+      <a href="admin.html"><button>Back</button></a>
+      <button id="logoutBtn" class="danger">Logout</button>
+    </div>
+  </div>
 
-<hr>
+  <!-- ================= FILTERS ================= -->
+  <div class="section flex">
+    <div>
+      <label>Date</label>
+      <input type="date" id="sheetDate">
+    </div>
 
-<label>Date</label>
-<input type="date" id="sheetDate">
+    <div>
+      <label>Outlet</label>
+      <select id="outletSelect"></select>
+    </div>
 
-<label>Outlet</label>
-<select id="outletSelect"></select>
+    <div style="align-self:flex-end">
+      <button id="loadSheetBtn">Load Sheet</button>
+    </div>
+  </div>
 
-<button id="loadSheetBtn">Load Sheet</button>
-<button id="downloadCSV">Download CSV</button>
-<button id="downloadExcel">Download Excel</button>
-<button id="downloadPDF">Download PDF</button>
+  <!-- ================= ACTIONS ================= -->
+  <div class="section flex">
+    <button id="downloadCSV">CSV</button>
+    <button id="downloadExcel">Excel</button>
+    <button id="downloadPDF">PDF</button>
+    <button id="closeDayBtn" class="danger">Close Day</button>
+  </div>
 
+  <!-- ================= STOCK TABLE ================= -->
+  <div class="section table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>SNO</th>
+          <th>CASES</th>
+          <th>NAME</th>
+          <th>PT</th>
+          <th>RACK</th>
+          <th>OB</th>
+          <th>REC</th>
+          <th>TTL</th>
+          <th>CB</th>
+          <th>SALE</th>
+          <th>MRP</th>
+          <th>DISCOUNT</th>
+          <th>TOTAL</th>
+        </tr>
+      </thead>
+      <tbody id="sheetBody"></tbody>
+    </table>
+  </div>
+
+  <!-- ================= DAY TRANSACTIONS ================= -->
+  <div class="section">
+    <h3>Day Transactions</h3>
+
+    <div class="grid-2">
+      <input type="number" id="txnCash" placeholder="Cash">
+      <input type="number" id="txnCard" placeholder="Card">
+      <input type="number" id="txnUPI" placeholder="UPI">
+      <input type="number" id="txnCredit" placeholder="Credit">
+    </div>
+
+    <h4>Expenditures</h4>
+    <div id="expenseList"></div>
+
+    <button id="addExpenseBtn">+ Add Expense</button>
+    <button id="saveTransactionsBtn">Save Transactions</button>
+
+    <p id="txnMsg" style="color:green"></p>
+    <p id="txnError" style="color:red"></p>
+  </div>
+
+  <p id="error" style="color:red"></p>
+
+</div>
+
+<!-- ================= CLOSE DAY MODAL ================= -->
+<div id="closeModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,.6);">
+  <div class="section" style="max-width:420px; margin:8% auto;">
+    <h3>Confirm Day Closing</h3>
+
+    <p id="closeSummary"></p>
+    <p id="closeError" style="color:red"></p>
+
+    <div class="flex">
+      <button id="confirmClose" class="danger">Confirm Close</button>
+      <button onclick="document.getElementById('closeModal').style.display='none'">
+        Cancel
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= LIBRARIES ================= -->
 <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.29/jspdf.plugin.autotable.min.js"></script>
-
-
-<hr>
-
-<table border="1" width="100%">
-  <thead>
-    <tr>
-      <th>SNO</th>
-      <th>CASES</th>
-      <th>NAME</th>
-      <th>PT</th>
-      <th>RACK</th>
-      <th>OB</th>
-      <th>REC</th>
-      <th>TTL</th>
-      <th>CB</th>
-      <th>SALE</th>
-      <th>MRP</th>
-      <th>DISCOUNT</th>
-      <th>TOTAL</th>
-    </tr>
-  </thead>
-  <tbody id="sheetBody"></tbody>
-</table>
-
-<p id="error" style="color:red"></p>
 
 <script type="module" src="js/daily-sheet.js"></script>
 </body>
